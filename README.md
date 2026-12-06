@@ -14,10 +14,6 @@
 
 **Backend:** [https://trishulreviews-api.onrender.com](https://trishulreviews-api.onrender.com)
 
-## 🎬 Demo Video
-
-[Watch on YouTube](https://youtube.com) ← *(update this link after recording)*
-
 ---
 
 ## 📸 Screenshots
